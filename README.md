@@ -1,1 +1,1 @@
-# Titanic-ML-Complete-Pipeline
+ML-Internship-Tasks
